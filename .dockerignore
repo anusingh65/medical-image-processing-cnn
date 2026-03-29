@@ -1,0 +1,9 @@
+__pycache__
+*.py[cod]
+.git
+.env
+.venv
+*.pt
+data/patient_records.json
+.pytest_cache
+.DS_Store

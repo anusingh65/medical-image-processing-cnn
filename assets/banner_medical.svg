@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#063d52"/>
+      <stop offset="50%" style="stop-color:#0a5c72"/>
+      <stop offset="100%" style="stop-color:#0d7a8c"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#b8e8f0;stop-opacity:0.35"/>
+      <stop offset="100%" style="stop-color:#b8e8f0;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="160" fill="url(#bg)" rx="6"/>
+  <!-- Abstract chest / radiograph silhouette -->
+  <g opacity="0.45" fill="none" stroke="#c5eef5" stroke-width="1.2">
+    <path d="M380 130 C360 90 370 40 450 35 C530 40 540 90 520 130"/>
+    <path d="M450 35 L450 130"/>
+    <ellipse cx="450" cy="75" rx="85" ry="55" opacity="0.5"/>
+  </g>
+  <!-- ECG-style rhythm -->
+  <polyline points="40,95 80,95 95,55 120,125 150,95 220,95 235,70 255,115 290,95 340,95"
+    fill="none" stroke="#7dd3dc" stroke-width="2" opacity="0.85"/>
+  <!-- Cross / care symbol -->
+  <g transform="translate(780,40)" opacity="0.9">
+    <rect x="18" y="0" width="14" height="50" rx="3" fill="#e8f8fa"/>
+    <rect x="0" y="18" width="50" height="14" rx="3" fill="#e8f8fa"/>
+  </g>
+  <!-- Scan lines hint -->
+  <g opacity="0.15" stroke="#ffffff" stroke-width="0.5">
+    <line x1="0" y1="40" x2="900" y2="40"/>
+    <line x1="0" y1="80" x2="900" y2="80"/>
+    <line x1="0" y1="120" x2="900" y2="120"/>
+  </g>
+  <text x="48" y="48" fill="#e8f8fa" font-family="system-ui,sans-serif" font-size="22" font-weight="600">Medical imaging workspace</text>
+  <text x="48" y="78" fill="#9fd4e0" font-family="system-ui,sans-serif" font-size="13">Decorative illustration  not patient data</text>
+</svg>

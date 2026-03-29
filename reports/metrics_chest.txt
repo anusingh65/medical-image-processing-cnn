@@ -1,0 +1,4 @@
+body_part=Chest
+flag=pneumoniamnist
+AUC=0.946411
+ACC=0.783654

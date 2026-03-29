@@ -1,0 +1,7 @@
+body_part=Brain
+flag=brain_tumor_local
+n_classes=4
+classes=glioma,meningioma,no_tumor,pituitary
+AUC=1.000000
+ACC=1.000000
+n_test=8

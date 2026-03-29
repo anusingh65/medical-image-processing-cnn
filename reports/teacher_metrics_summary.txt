@@ -1,0 +1,18 @@
+Test-set metrics (run: python3 evaluate.py --all)
+
+Educational demo only — not for clinical use.
+
+--- metrics_chest.txt ---
+body_part=Chest
+flag=pneumoniamnist
+AUC=0.946411
+ACC=0.783654
+
+--- metrics_brain.txt ---
+body_part=Brain
+flag=brain_tumor_local
+n_classes=4
+classes=glioma,meningioma,no_tumor,pituitary
+AUC=1.000000
+ACC=1.000000
+n_test=8

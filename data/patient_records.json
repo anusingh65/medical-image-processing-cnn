@@ -1,0 +1,734 @@
+{
+  "patients": {
+    "anu": {
+      "created_at": "2026-03-22T19:32:52",
+      "visits": [
+        {
+          "time": "2026-03-22T19:33:29",
+          "study_id": "70BB362A",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): No finding crossed a high-confidence bar on this toy model. That does not mean “normal” on a real scan—only that the demo output is weak/unclear.",
+          "top_findings": [
+            {
+              "name": "infiltration",
+              "probability": 0.11068
+            },
+            {
+              "name": "nodule",
+              "probability": 0.02631
+            },
+            {
+              "name": "consolidation",
+              "probability": 0.02603
+            },
+            {
+              "name": "mass",
+              "probability": 0.02118
+            },
+            {
+              "name": "atelectasis",
+              "probability": 0.01603
+            }
+          ]
+        }
+      ]
+    },
+    "Anurag": {
+      "created_at": "2026-03-22T19:40:31",
+      "visits": [
+        {
+          "time": "2026-03-22T19:40:53",
+          "study_id": "B36B7C0A",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): No finding crossed a high-confidence bar on this toy model. That does not mean “normal” on a real scan—only that the demo output is weak/unclear.",
+          "top_findings": [
+            {
+              "name": "infiltration",
+              "probability": 0.09461
+            },
+            {
+              "name": "atelectasis",
+              "probability": 0.02723
+            },
+            {
+              "name": "nodule",
+              "probability": 0.02456
+            },
+            {
+              "name": "consolidation",
+              "probability": 0.02282
+            },
+            {
+              "name": "mass",
+              "probability": 0.01863
+            }
+          ]
+        }
+      ]
+    },
+    "anu_011": {
+      "created_at": "2026-03-22T19:46:41",
+      "visits": [
+        {
+          "time": "2026-03-22T19:46:52",
+          "study_id": "85E8AABE",
+          "body_part": "Skin",
+          "plain_summary": "Plain summary (demo): Top skin-lesion category (HAM10000-style classes): melanocytic nevi (~61%). Not a biopsy or diagnosis.",
+          "top_findings": [
+            {
+              "name": "melanocytic nevi",
+              "probability": 0.60546
+            },
+            {
+              "name": "benign keratosis-like lesions",
+              "probability": 0.27497
+            },
+            {
+              "name": "melanoma",
+              "probability": 0.11729
+            },
+            {
+              "name": "basal cell carcinoma",
+              "probability": 0.00163
+            },
+            {
+              "name": "dermatofibroma",
+              "probability": 0.00025
+            },
+            {
+              "name": "actinic keratoses and intraepithelial carcinoma",
+              "probability": 0.00021
+            },
+            {
+              "name": "vascular lesions",
+              "probability": 0.00019
+            }
+          ]
+        }
+      ]
+    },
+    "krish_011": {
+      "created_at": "2026-03-23T09:38:37",
+      "visits": [
+        {
+          "time": "2026-03-23T09:38:53",
+          "study_id": "4B7EDCDE",
+          "body_part": "Bone",
+          "plain_summary": "Plain summary (demo): The model’s top rib-fracture–type category is buckle rib fracture (~83%). Treat as a research label, not proof of fracture or its type.",
+          "top_findings": [
+            {
+              "name": "buckle rib fracture",
+              "probability": 0.83198
+            },
+            {
+              "name": "nondisplaced rib fracture",
+              "probability": 0.16801
+            },
+            {
+              "name": "displaced rib fracture",
+              "probability": 1e-05
+            }
+          ]
+        }
+      ]
+    },
+    "akshat_011": {
+      "created_at": "2026-03-24T11:50:50",
+      "visits": [
+        {
+          "time": "2026-03-24T11:52:35",
+          "study_id": "67BBDA24",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Synapse benchmark label: inhibitory synapse (~98%). This is not a brain disease scan and not a clinical brain MRI result.",
+          "top_findings": [
+            {
+              "name": "inhibitory synapse",
+              "probability": 0.97914
+            },
+            {
+              "name": "excitatory synapse",
+              "probability": 0.02086
+            }
+          ]
+        },
+        {
+          "time": "2026-03-24T11:52:58",
+          "study_id": "67BBDA24",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): No finding crossed a high-confidence bar on this toy model. That does not mean “normal” on a real scan—only that the demo output is weak/unclear.",
+          "top_findings": [
+            {
+              "name": "mass",
+              "probability": 0.12234
+            },
+            {
+              "name": "infiltration",
+              "probability": 0.11335
+            },
+            {
+              "name": "nodule",
+              "probability": 0.09878
+            },
+            {
+              "name": "consolidation",
+              "probability": 0.07283
+            },
+            {
+              "name": "effusion",
+              "probability": 0.06022
+            }
+          ]
+        },
+        {
+          "time": "2026-03-24T11:55:00",
+          "study_id": "A1106B6D",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): No finding crossed a high-confidence bar on this toy model. That does not mean “normal” on a real scan—only that the demo output is weak/unclear.",
+          "top_findings": [
+            {
+              "name": "infiltration",
+              "probability": 0.11068
+            },
+            {
+              "name": "nodule",
+              "probability": 0.02631
+            },
+            {
+              "name": "consolidation",
+              "probability": 0.02603
+            },
+            {
+              "name": "mass",
+              "probability": 0.02118
+            },
+            {
+              "name": "atelectasis",
+              "probability": 0.01603
+            }
+          ]
+        }
+      ]
+    },
+    "anu011": {
+      "created_at": "2026-03-25T20:11:29",
+      "visits": [
+        {
+          "time": "2026-03-25T20:12:00",
+          "study_id": "831E9E54",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): No finding crossed a high-confidence bar on this toy model. That does not mean “normal” on a real scan—only that the demo output is weak/unclear.",
+          "top_findings": [
+            {
+              "name": "infiltration",
+              "probability": 0.1205
+            },
+            {
+              "name": "mass",
+              "probability": 0.10943
+            },
+            {
+              "name": "nodule",
+              "probability": 0.09556
+            },
+            {
+              "name": "pneumothorax",
+              "probability": 0.06164
+            },
+            {
+              "name": "consolidation",
+              "probability": 0.05336
+            },
+            {
+              "name": "effusion",
+              "probability": 0.05187
+            }
+          ]
+        },
+        {
+          "time": "2026-03-25T20:13:01",
+          "study_id": "831E9E54",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Synapse benchmark label: inhibitory synapse (~86%). This is not a brain disease scan and not a clinical brain MRI result.",
+          "top_findings": [
+            {
+              "name": "inhibitory synapse",
+              "probability": 0.8647
+            },
+            {
+              "name": "excitatory synapse",
+              "probability": 0.1353
+            }
+          ]
+        }
+      ]
+    },
+    "ak_011": {
+      "created_at": "2026-03-28T01:08:35",
+      "visits": [
+        {
+          "time": "2026-03-28T01:09:30",
+          "study_id": "22386105",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Top brain-route label is yes (~100%). This is not a diagnosis; it is an educational model output only.",
+          "top_findings": [
+            {
+              "name": "yes",
+              "probability": 0.9989
+            },
+            {
+              "name": "no",
+              "probability": 0.0011
+            }
+          ]
+        }
+      ]
+    },
+    "anusingh_021": {
+      "created_at": "2026-03-28T03:33:03",
+      "visits": [
+        {
+          "time": "2026-03-28T03:33:03",
+          "study_id": "691E3C25",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: glioma (~84%), meningioma (~15%), no_tumor (~1%). Highest class: glioma (~84%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "glioma",
+              "probability": 0.83566
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.15403
+            },
+            {
+              "name": "no_tumor",
+              "probability": 0.00821
+            },
+            {
+              "name": "pituitary",
+              "probability": 0.0021
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:33:50",
+          "study_id": "229B6837",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: glioma (~98%), meningioma (~2%), no_tumor (~0%). Highest class: glioma (~98%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "glioma",
+              "probability": 0.98137
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.01776
+            },
+            {
+              "name": "no_tumor",
+              "probability": 0.00061
+            },
+            {
+              "name": "pituitary",
+              "probability": 0.00026
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:34:53",
+          "study_id": "23C6388D",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: glioma (~99%), meningioma (~1%), no_tumor (~0%). Highest class: glioma (~99%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "glioma",
+              "probability": 0.99263
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.00615
+            },
+            {
+              "name": "no_tumor",
+              "probability": 0.00104
+            },
+            {
+              "name": "pituitary",
+              "probability": 0.00017
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:35:25",
+          "study_id": "23C6388D",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99925
+            },
+            {
+              "name": "normal",
+              "probability": 0.00075
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:35:42",
+          "study_id": "E53D56CB",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99997
+            },
+            {
+              "name": "normal",
+              "probability": 3e-05
+            }
+          ]
+        }
+      ]
+    },
+    "anusingh_111": {
+      "created_at": "2026-03-28T03:54:16",
+      "visits": [
+        {
+          "time": "2026-03-28T03:54:16",
+          "study_id": "4B7C853D",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99948
+            },
+            {
+              "name": "normal",
+              "probability": 0.00052
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:54:28",
+          "study_id": "040BF790",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): Highest-scoring label among the 2 classes is normal (~100% estimated). Many conditions can overlap on X-rays; only a clinician can interpret.",
+          "top_findings": [
+            {
+              "name": "normal",
+              "probability": 0.99854
+            },
+            {
+              "name": "pneumonia",
+              "probability": 0.00146
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:54:43",
+          "study_id": "88F9001F",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99971
+            },
+            {
+              "name": "normal",
+              "probability": 0.00029
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:54:56",
+          "study_id": "ED1E6BCE",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~92% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.92384
+            },
+            {
+              "name": "normal",
+              "probability": 0.07616
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:55:22",
+          "study_id": "3A2BC46E",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99965
+            },
+            {
+              "name": "normal",
+              "probability": 0.00035
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:55:38",
+          "study_id": "F34449C1",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): Highest-scoring label among the 2 classes is normal (~100% estimated). Many conditions can overlap on X-rays; only a clinician can interpret.",
+          "top_findings": [
+            {
+              "name": "normal",
+              "probability": 0.99708
+            },
+            {
+              "name": "pneumonia",
+              "probability": 0.00292
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:56:37",
+          "study_id": "0CD36552",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99996
+            },
+            {
+              "name": "normal",
+              "probability": 4e-05
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:56:54",
+          "study_id": "5C9BB78B",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): Highest-scoring label among the 2 classes is normal (~100% estimated). Many conditions can overlap on X-rays; only a clinician can interpret.",
+          "top_findings": [
+            {
+              "name": "normal",
+              "probability": 0.99995
+            },
+            {
+              "name": "pneumonia",
+              "probability": 5e-05
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:57:10",
+          "study_id": "E916FBE2",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99903
+            },
+            {
+              "name": "normal",
+              "probability": 0.00097
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:57:24",
+          "study_id": "022EC344",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99971
+            },
+            {
+              "name": "normal",
+              "probability": 0.00029
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:57:44",
+          "study_id": "5BD6AC9B",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): Highest-scoring label among the 2 classes is normal (~100% estimated). Many conditions can overlap on X-rays; only a clinician can interpret.",
+          "top_findings": [
+            {
+              "name": "normal",
+              "probability": 0.99995
+            },
+            {
+              "name": "pneumonia",
+              "probability": 5e-05
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:57:56",
+          "study_id": "6BEF3F12",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99989
+            },
+            {
+              "name": "normal",
+              "probability": 0.00011
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:58:07",
+          "study_id": "7CC9E17A",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99996
+            },
+            {
+              "name": "normal",
+              "probability": 4e-05
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T03:58:17",
+          "study_id": "179B72CC",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99654
+            },
+            {
+              "name": "normal",
+              "probability": 0.00346
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T04:00:01",
+          "study_id": "179B72CC",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: no_tumor (~93%), meningioma (~3%), glioma (~3%). Highest class: no_tumor (~93%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "no_tumor",
+              "probability": 0.9341
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.03019
+            },
+            {
+              "name": "glioma",
+              "probability": 0.02832
+            },
+            {
+              "name": "pituitary",
+              "probability": 0.00739
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T04:00:34",
+          "study_id": "E6731215",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: glioma (~92%), meningioma (~8%), no_tumor (~0%). Highest class: glioma (~92%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "glioma",
+              "probability": 0.92203
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.07778
+            },
+            {
+              "name": "no_tumor",
+              "probability": 0.00012
+            },
+            {
+              "name": "pituitary",
+              "probability": 7e-05
+            }
+          ]
+        }
+      ]
+    },
+    "anu_435": {
+      "created_at": "2026-03-28T10:02:58",
+      "visits": [
+        {
+          "time": "2026-03-28T10:04:00",
+          "study_id": "72618711",
+          "body_part": "Brain",
+          "plain_summary": "Plain summary (demo): Multi-class top labels: glioma (~58%), meningioma (~27%), no_tumor (~12%). Highest class: glioma (~58%). Not a diagnosis.",
+          "top_findings": [
+            {
+              "name": "glioma",
+              "probability": 0.57808
+            },
+            {
+              "name": "meningioma",
+              "probability": 0.27221
+            },
+            {
+              "name": "no_tumor",
+              "probability": 0.12482
+            },
+            {
+              "name": "pituitary",
+              "probability": 0.0249
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T10:06:26",
+          "study_id": "72618711",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99766
+            },
+            {
+              "name": "normal",
+              "probability": 0.00234
+            }
+          ]
+        },
+        {
+          "time": "2026-03-28T10:06:44",
+          "study_id": "0C6455FE",
+          "body_part": "Chest",
+          "plain_summary": "Plain summary (demo): The model’s top label is pneumonia (~100% estimated). This is not a diagnosis and must not guide care.",
+          "top_findings": [
+            {
+              "name": "pneumonia",
+              "probability": 0.99694
+            },
+            {
+              "name": "normal",
+              "probability": 0.00306
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
